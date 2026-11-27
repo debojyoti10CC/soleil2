@@ -16,3 +16,5 @@ master.dpapi
 master.key
 .DS_Store
 Thumbs.db
+.env.local
+.vscode/
